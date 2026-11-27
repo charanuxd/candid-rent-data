@@ -1,0 +1,13 @@
+city,home_type,median_monthly_rent,currency,rents,published
+Bengaluru,2BHK,33000,INR,64,2026-11
+Bengaluru,3BHK,57000,INR,112,2026-11
+Bay Area,Room,1500,USD,123,2026-11
+Bay Area,2BR,3950,USD,112,2026-11
+Bay Area,3BR,4950,USD,75,2026-11
+Bay Area,4BR+,5500,USD,23,2026-11
+London,Room,900,GBP,40,2026-11
+New York,Room,1850,USD,300,2026-11
+New York,Studio,3400,USD,81,2026-11
+New York,1BR,4000,USD,128,2026-11
+New York,2BR,4500,USD,53,2026-11
+Dublin,Room,950,EUR,145,2026-11
